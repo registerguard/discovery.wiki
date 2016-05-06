@@ -1,5 +1,9 @@
+##The 'S3Response Error: 301 Moved Permanently' thing ... ##
+
 If you get this:
 ```bash
+$ tarbell publish production
+
 Deploying Discovery 2016 to production (cloud.registerguard.com/discovery)
 
 Using default bucket credentials
